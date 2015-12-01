@@ -1,1 +1,1 @@
-©PepperMail®
+© PepperMail ®
